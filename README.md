@@ -1,50 +1,68 @@
 # ♾️ Хроники бесконечной души: Путь понимания
+### *Chronicles of the Infinite Soul: The Path of Comprehension*
 
-[![Статус](https://img.shields.io/badge/Статус-Открытый_Бета--тест_v0.9-06b6d4?style=for-the-badge)](https://infinite-soul-chronicles.vercel.app)
-[![Играть онлайн](https://img.shields.io/badge/Играть_в_браузере-infinite--soul--chronicles.vercel.app-f59e0b?style=for-the-badge)](https://infinite-soul-chronicles.vercel.app)
-[![Исходный код](https://img.shields.io/badge/Исходный_код-В_закрытом_доступе_(Private)-475569?style=for-the-badge)](#исходный-код-и-доступ)
+[![Статус / Status](https://img.shields.io/badge/Beta_v0.9-Open_Beta_Test-06b6d4?style=for-the-badge)](https://infinite-soul-chronicles.vercel.app)
+[![Играть / Play](https://img.shields.io/badge/Play_Online-infinite--soul--chronicles.vercel.app-f59e0b?style=for-the-badge)](https://infinite-soul-chronicles.vercel.app)
+[![Языки / Languages](https://img.shields.io/badge/Languages-RU_%7C_EN-6366f1?style=for-the-badge)](https://infinite-soul-chronicles.vercel.app)
+[![Исходный код / Source](https://img.shields.io/badge/Source_Code-Private_(Closed_Access)-475569?style=for-the-badge)](#исходный-код-и-доступ--source-code--access)
 
 > *«Бесконечность утомляет даже того, кто держит её своды... Тебе предстоит череда перерождений в бесчисленных мирах — каждый раз в новом смертном теле, в случайной семье и с новыми законами бытия. Но твоя память и всё, что твоя душа сумеет по-настоящему понять, останется с тобой навсегда».*
 
 ---
 
-## 🌐 Перейти в игру
+## 🌐 Играть в браузере / Play Online
 
-👉 **[Начать свой путь: https://infinite-soul-chronicles.vercel.app](https://infinite-soul-chronicles.vercel.app)**
+👉 **[https://infinite-soul-chronicles.vercel.app](https://infinite-soul-chronicles.vercel.app)**
 
-*(Адаптировано для ПК, планшетов и смартфонов — работает прямо в браузере без установки)*
-
----
-
-## 📖 О проекте
-
-**«Хроники бесконечной души: Путь понимания»** — интерактивная философско-психологическая ИИ-сага о череде перерождений по мотивам авторского веб-романа **Странствующего Учёного**.
-
-Это не классическая RPG с цифрами урона, полосками опыта и «правильными» ответами. Здесь главным инструментом игрока становится **ясность собственной мысли**, умение формулировать решения своими словами и принимать последствия прожитого пути.
-
-### Ключевые особенности
-
-- **🕯️ Один аккаунт — одна нестираемая вечная душа:** ваша хроника создаётся только один раз. Её нельзя удалить, откатить к старому сохранению или начать с чистого листа — даже смерть смертного сосуда становится не концом («Game Over»), а переходом в Личную Пустоту и новым рождением с сохранённой памятью.
-- **🌍 Живые миры и слепой жребий рождения:** никаких вшитых «систем уровней». Каждое перерождение забрасывает душу в уникальный мир (от низкоэнергетических эпох клинка и пороха до миров культивации, магии или звёздных цивилизаций) со случайной семьёй и врождёнными особенностями тела.
-- **🧠 Трёхуровневая Панель Пониманий:** всё, что ваша душа глубоко осмыслила в прошлых жизнях — законы пространства, пути меча, ремёсла, сильные человеческие чувства (любовь, ненависть, скорбь, решимость) и фундаментальные столпы **Жизни, Смерти, Души и Времени** — остаётся с вами навсегда и суммируется сквозь века.
-- **⚒️ Мастерская Приёмов Дара:** развивайте свой единственный изначальный дар, конструируя собственные приёмы и способы применения. Скорость освоения и мощь техники напрямую зависят от того, насколько целостно и логично вы объяснили её принцип, а также от глубины накопленных пониманий.
-- **🎨 Иллюстрации сцен с памятью внешности:** нейросетевой визуализатор создаёт атмосферные кадры ключевых событий, удерживая неизменные черты внешности текущего воплощения и важных встреченных персонажей.
-- **🛡️ Личный профиль и приватность:** уникальные идентификаторы душ (`SOUL-ID`), достижения пути и гибкие раздельные настройки видимости профиля (достижения, понимания и архив прошлых жизней).
+- 🇷🇺 **Русская** и 🌐 **Английская (English)** версии доступны прямо в шапке игры (`RU | EN`).
+- Адаптировано для ПК, планшетов и смартфонов без установки.
 
 ---
 
-## 🧪 Открытый Бета-тест (v0.9)
+## 📚 Оригинальное ранобэ / Original Web Novel
 
-В настоящий момент проект выпущен в формате **открытого бета-тестирования**:
-1. **Обратная связь:** прямо в верхнем меню игры доступна кнопка **«Связь с админом»**, через которую можно отправить сообщение о найденном баге, идею или вопрос напрямую автору и получить ответ внутри своего профиля.
-2. **Примечание о генерации:** сейчас к проекту подключены бесплатные узлы API нейросетей (как для текста, так и для генерации иллюстраций), поэтому в часы высокой нагрузки возможны задержки или временные сбои генерации — в таком случае достаточно повторить действие (при желании в настройках также можно подключить собственный ключ OpenRouter).
+Игра создана по мотивам авторского веб-романа **«Хроники бесконечной души: Путь понимания»** (*Chronicles of the Infinite Soul: The Path of Comprehension*, автор — **Странствующий Учёный** / *Wayfaring Scholar*).
+
+### 🇷🇺 Русскоязычные платформы
+- 📖 **Author.Today:** [https://author.today/work/654381](https://author.today/work/654381)
+- 📖 **Литнет (Litnet):** [https://litnet.com/ru/book/xroniki-beskonechnoi-dushi-put-ponimaniya-b641782](https://litnet.com/ru/book/xroniki-beskonechnoi-dushi-put-ponimaniya-b641782)
+- 📖 **RanobeLIB:** [https://ranobelib.me/ru/book/275479--xroniki-beskonecnoi-dusi-put-ponimaniia](https://ranobelib.me/ru/book/275479--xroniki-beskonecnoi-dusi-put-ponimaniia)
+
+### 🌐 English Platforms
+- 📖 **Scribble Hub:** [https://www.scribblehub.com/series/2695566/chronicles-of-the-infinite-soul-the-path-of-comprehension/](https://www.scribblehub.com/series/2695566/chronicles-of-the-infinite-soul-the-path-of-comprehension/)
+- 📖 **Royal Road:** [https://www.royalroad.com/fiction/206530/chronicles-of-the-infinite-soul-the-path-of-comprehension](https://www.royalroad.com/fiction/206530/chronicles-of-the-infinite-soul-the-path-of-comprehension)
+- 📖 **Webnovel:** [https://www.webnovel.com/book/37513527800515705](https://www.webnovel.com/book/37513527800515705)
 
 ---
 
-## 🔒 Исходный код и доступ
+## 📖 О проекте (RU)
 
-Данный публичный репозиторий является **официальной витриной и карточкой проекта** для портфолио и участников бета-теста.
+**«Хроники бесконечной души: Путь понимания»** — интерактивная философско-психологическая ИИ-сага о череде перерождений без уровней, очков опыта и перезагрузок сохранений.
+
+- **🕯️ Один аккаунт — одна нестираемая вечная душа:** ваша хроника создаётся один-единственный раз. Её нельзя удалить или начать заново — даже смерть смертного тела становится переходом в Личную Пустоту и новым рождением с сохранённой памятью.
+- **🌍 Живые миры и случайная родословная:** каждое воплощение забрасывает душу в новый мир со своими законами сил и случайной семьёй.
+- **🧠 Трёхуровневая Панель Пониманий и Мастерская Приёмов:** создавайте собственные техники на основе своего дара и накопленных пониманий (включая эмоциональные грани и Высшие Законы Жизни, Смерти, Души и Времени).
+- **🎨 Иллюстрации сцен с памятью внешности персонажей.**
+- **👥 Профиль, достижения, друзья и приватность:** уникальные `SOUL-ID`, добавление друзей и индивидуальные настройки видимости разделов профиля.
+- **🧪 Открытый Бета-тест (v0.9):** сейчас из-за отсутствия финансирования к проекту подключены только бесплатные API нейросетей, поэтому во время генерации возможны задержки или временные сбои (при ошибке достаточно повторить действие). В игре работает меню **«Связь с админом»** для баг-репортов и идей.
+
+---
+
+## 🌍 About the Game (EN)
+
+**Chronicles of the Infinite Soul: The Path of Comprehension** is an interactive philosophical AI reincarnation saga based on the original web novel, featuring zero RPG levels, zero save-scumming, and complete freedom of thought.
+
+- **🕯️ One Account — One Irreversible Eternal Soul:** your soul chronicle is created once and can never be deleted or reset; mortal death transitions you into your Personal Void before your next rebirth with memories intact.
+- **🧠 3-Tier Comprehension Panel & Technique Workshop:** forge custom techniques from your sole starting gift, shaped by the clarity of your explanation, your mortal vessel's affinity, and comprehension depth across lifetimes.
+- **🎨 Live Scene Illustrations** with locked character appearance continuity, **Friends & Profile Privacy Controls**, and an in-game **Contact Admin** channel for Open Beta feedback.
+- *Note:* Due to a lack of funding, the Open Beta currently runs on free neural network APIs, so occasional generation delays or retries may occur — thank you for your understanding!
+
+---
+
+## 🔒 Исходный код и доступ / Source Code & Access
+
+Данный публичный репозиторий является **официальной витриной проекта** для портфолио и участников бета-теста.
 
 > **Исходный код клиентской части, игрового движка, промпт-архитектуры и серверных правил безопасности находится в закрытом доступе (Private Repository).**
-
-Все права на вселенную, лор и концепцию принадлежат автору проекта (**Странствующий Учёный** / `@Shuhrat25`).
+>
+> *This public repository serves as the official showcase and entry point for the game. All source code, narrative engine prompts, and backend security rules are maintained in a **Private Repository**.*
