@@ -2,7 +2,7 @@
 ### *Chronicles of the Infinite Soul: The Path of Comprehension*
 
 [![Статус / Status](https://img.shields.io/badge/Beta_v0.9-Open_Beta_Test-06b6d4?style=for-the-badge)](https://infinite-soul-chronicles.vercel.app)
-[![Играть / Play](https://img.shields.io/badge/Play_Online-infinite--soul--chronicles.vercel.app-f59e0b?style=for-the-badge)](https://infinite-soul-chronicles.vercel.app)
+[![Жанр / Genre](https://img.shields.io/badge/Genre-Interactive_Story_%26_Life_Sim-f59e0b?style=for-the-badge)](https://infinite-soul-chronicles.vercel.app)
 [![Языки / Languages](https://img.shields.io/badge/Languages-RU_%7C_EN-6366f1?style=for-the-badge)](https://infinite-soul-chronicles.vercel.app)
 [![Исходный код / Source](https://img.shields.io/badge/Source_Code-Private_(Closed_Access)-475569?style=for-the-badge)](#исходный-код-и-доступ--source-code--access)
 
@@ -15,7 +15,7 @@
 👉 **[https://infinite-soul-chronicles.vercel.app](https://infinite-soul-chronicles.vercel.app)**
 
 - 🇷🇺 **Русская** и 🌐 **Английская (English)** версии доступны прямо в шапке игры (`RU | EN`).
-- Адаптировано для ПК, планшетов и смартфонов без установки.
+- Работает прямо в браузере на ПК, планшетах и смартфонах без установки.
 
 ---
 
@@ -37,24 +37,33 @@
 
 ## 📖 О проекте (RU)
 
-**«Хроники бесконечной души: Путь понимания»** — интерактивная философско-психологическая ИИ-сага о череде перерождений без уровней, очков опыта и перезагрузок сохранений.
+**«Хроники бесконечной души: Путь понимания»** — это глубокая **сюжетная интерактивная игра о проживании человеческих судеб**, в которой каждое ваше решение шаг за шагом определяет вашу жизнь от детства до глубокой старости.
 
-- **🕯️ Один аккаунт — одна нестираемая вечная душа:** ваша хроника создаётся один-единственный раз. Её нельзя удалить или начать заново — даже смерть смертного тела становится переходом в Личную Пустоту и новым рождением с сохранённой памятью.
-- **🌍 Живые миры и случайная родословная:** каждое воплощение забрасывает душу в новый мир со своими законами сил и случайной семьёй.
-- **🧠 Трёхуровневая Панель Пониманий и Мастерская Приёмов:** создавайте собственные техники на основе своего дара и накопленных пониманий (включая эмоциональные грани и Высшие Законы Жизни, Смерти, Души и Времени).
-- **🎨 Иллюстрации сцен с памятью внешности персонажей.**
-- **👥 Профиль, достижения, друзья и приватность:** уникальные `SOUL-ID`, добавление друзей и индивидуальные настройки видимости разделов профиля.
-- **🧪 Открытый Бета-тест (v0.9):** сейчас из-за отсутствия финансирования к проекту подключены только бесплатные API нейросетей, поэтому во время генерации возможны задержки или временные сбои (при ошибке достаточно повторить действие). В игре работает меню **«Связь с админом»** для баг-репортов и идей.
+Здесь нет навязанных сражений, квестов по спасению мира или цифр урона. Вы сами выбираете, как прожить отпущенный век: стать деревенским лекарем, учёным-исследователем, купцом, творцом, дипломатом, основателем семьи и династии, странником или искателем древних тайн. В любой сцене можно не только выбрать предложенное направление, но и **написать свой поступок, слова или замысел своими словами** — и живой мир подстроится под ваш выбор.
+
+### Главные особенности
+
+- **🧭 Полная свобода управлять своей жизнью:** кем быть, кого любить, чему посвятить годы, помогать ли людям или идти своим уединённым путём — сюжет целиком строится вокруг ваших решений.
+- **🕯️ Один аккаунт — одна необратимая судьба души:** ваша хроника создаётся только один раз. Её нельзя удалить или откатить назад — каждый выбор имеет настоящий вес, а уход из жизни становится не концом игры, а переходом в новое рождение с сохранённой памятью и жизненным опытом.
+- **🌍 Разнообразные миры и слепой жребий семьи:** в каждом новом воплощении вы рождаетесь в случайной семье, эпохе и культуре со своими законами бытия, ремёслами и устройством общества.
+- **🧠 Память и Понимание прожитого:** всё, что ваша душа по-настоящему осмыслила за прошлые жизни — науки, ремёсла, природа мира, психология, глубокие человеческие чувства и законы Жизни, Смерти, Души и Времени — остаётся с вами навсегда и открывает новые возможности для вашего изначального дара.
+- **🎨 Живые иллюстрации ключевых моментов жизни** с сохранением внешности вашего героя и близких людей, с которыми свела судьба.
+- **👥 Профиль, друзья и приватность:** поиск других игроков, добавление в друзья и отдельные настройки видимости достижений, пониманий и прошлых жизней.
+
+> **🧪 Открытый Бета-тест (v0.9):** в данный момент из-за отсутствия финансирования к проекту подключены только бесплатные API нейросетей, поэтому во время генерации возможны задержки или временные сбои (при ошибке достаточно повторить выбор). Прямо в игре работает меню **«Связь с админом»** для отзывов и предложений.
 
 ---
 
 ## 🌍 About the Game (EN)
 
-**Chronicles of the Infinite Soul: The Path of Comprehension** is an interactive philosophical AI reincarnation saga based on the original web novel, featuring zero RPG levels, zero save-scumming, and complete freedom of thought.
+**Chronicles of the Infinite Soul: The Path of Comprehension** is a **story-driven interactive life-choice saga** where every decision shapes the course of your mortal life from childhood to your final breath.
 
-- **🕯️ One Account — One Irreversible Eternal Soul:** your soul chronicle is created once and can never be deleted or reset; mortal death transitions you into your Personal Void before your next rebirth with memories intact.
-- **🧠 3-Tier Comprehension Panel & Technique Workshop:** forge custom techniques from your sole starting gift, shaped by the clarity of your explanation, your mortal vessel's affinity, and comprehension depth across lifetimes.
-- **🎨 Live Scene Illustrations** with locked character appearance continuity, **Friends & Profile Privacy Controls**, and an in-game **Contact Admin** channel for Open Beta feedback.
+This is not an action battler or a numbers-driven RPG — there are no forced fights, levels, or scripted quests. You decide what kind of life to lead in each incarnation: become a healer, scholar, artisan, merchant, diplomat, artist, devoted parent raising a family, quiet hermit, or seeker of hidden mysteries. At every moment, you can either pick a path or **write your own words and decisions freely**, steering your own story.
+
+- **🧭 Shape Your Own Life Through Choice:** relationships, calling, moral dilemmas, peaceful crafts, family legacy, or grand ambitions — the narrative follows the life you choose to build.
+- **🕯️ One Account — One Irreversible Soul:** your chronicle is created once and can never be deleted or reloaded; every choice carries true weight, and mortal death leads naturally into your next rebirth with all memories intact.
+- **🧠 Accumulated Wisdom & Gift Evolution:** insights, crafts, heartfelt emotions, and laws understood across past lives stay with your soul forever, unlocking new ways to apply your starting gift.
+- **🎨 Illustrated Story Moments** with persistent character appearances, **Friends & Granular Profile Privacy**, and direct **Contact Admin** beta feedback.
 - *Note:* Due to a lack of funding, the Open Beta currently runs on free neural network APIs, so occasional generation delays or retries may occur — thank you for your understanding!
 
 ---
@@ -63,6 +72,6 @@
 
 Данный публичный репозиторий является **официальной витриной проекта** для портфолио и участников бета-теста.
 
-> **Исходный код клиентской части, игрового движка, промпт-архитектуры и серверных правил безопасности находится в закрытом доступе (Private Repository).**
+> **Исходный код клиентской части, сюжетного движка, промпт-архитектуры и серверных правил безопасности находится в закрытом доступе (Private Repository).**
 >
-> *This public repository serves as the official showcase and entry point for the game. All source code, narrative engine prompts, and backend security rules are maintained in a **Private Repository**.*
+> *This public repository serves as the official showcase and entry point for the game. All source code, story engine prompts, and backend security rules are maintained in a **Private Repository**.*
